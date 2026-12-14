@@ -1,48 +1,33 @@
-# 🧮 Wastage Calculator — Easy CV BD | ওয়েস্টেজ ক্যালকুলেটর অনলাইন
+# কত টাকা নষ্ট ক্যালকুলেটর — Wastage Calculator Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+মাস শেষে ‘টাকা গেল কোথায়’ ভাবেন? চা-আড্ডা, অনলাইন ফুড, মোবাইল ডেটা, অকারণ শপিং আর বিকাশ-নগদ ক্যাশ-আউট চার্জ — Easy CV BD-এর **কত টাকা নষ্ট ক্যালকুলেটর** পাঁচ খাতের ছোট ছোট খরচ একসঙ্গে যোগ করে দেখিয়ে দেয় মাসে ও বছরে আসলে কত টাকা অপচয় হচ্ছে, মজার রিপোর্ট কার্ডসহ।
 
-**Calculate wastage percentage online** with the Easy CV BD wastage calculator — for Bangladesh garments, factory, shop and job-card/production work.
+👉 **[আমার লস হিসাব করুন](https://easycvbd.com/tools/wastage-calculator.php)**
 
-**Easy CV BD ওয়েস্টেজ ক্যালকুলেটর দিয়ে অনলাইনে ওয়েস্টেজ পার্সেন্টেজ হিসাব করুন** — বাংলাদেশের গার্মেন্টস, ফ্যাক্টরি, দোকান ও জব-কার্ড/প্রোডাকশন কাজের জন্য।
+## পাঁচটি খাতের হিসাব
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **চা-আড্ডা** — চা, সিগারেট ও বন্ধুদের আড্ডার খরচ
+- **ফুড-কাচ্চি** — অনলাইন ফুড ডেলিভারি, কাচ্চি ও বিরিয়ানির খরচ
+- **ডেটা-রিলস** — মোবাইল ডেটা, এমবি ও ওয়াই-ফাইয়ের খরচ
+- **অকারণ শপিং** — দারাজ বা ফেসবুক পেজ থেকে আবেগে কেনা জিনিসের খরচ
+- **ক্যাশ-আউট চার্জ** — বিকাশ ও নগদের ক্যাশ-আউট চার্জ
 
-## 🔗 Links / লিংক
+## ফলাফলে যা পাবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/wastage-calculator.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+মাসিক বা বার্ষিক (×১২) হিসাব বেছে নিলে মোট অপচয়ের অঙ্ক, মজার উপাধি ও দেউলিয়া ঝুঁকির ধারণা পাওয়া যায়। মাসিক আয় দিলে (ঐচ্ছিক) আয়ের কত শতাংশ অপচয় হচ্ছে তাও জানা যায়। রিপোর্ট কার্ড download করে বন্ধুদের সঙ্গে শেয়ার বা চ্যালেঞ্জও করা যায়। বাংলা বা English, দুই রকম সংখ্যাতেই খরচ লেখা যায়।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## টাকা বাঁচানোর পাঁচটি সহজ উপায়
 
-| English | বাংলা |
-|---|---|
-| Wastage percentage calculation | ওয়েস্টেজ পার্সেন্টেজ হিসাব |
-| Garments, factory & shop use | গার্মেন্টস, ফ্যাক্টরি ও দোকানে ব্যবহার |
-| Instant result in browser | ব্রাউজারেই তাৎক্ষণিক ফলাফল |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+বেতন এলেই আগে সঞ্চয় আলাদা করুন, কেনাকাটায় ২৪ ঘণ্টার নিয়ম মানুন, ফুড ডেলিভারি অ্যাপ সপ্তাহে তিন বারের বেশি খুলবেন না, রিলসে দৈনিক টাইমার দিন, আর ক্যাশ-আউট বারবার না করে একবারে প্রয়োজনীয় টাকা তুলুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## কীভাবে ব্যবহার করবেন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 🧮 Enter total and wastage quantity. / মোট ও ওয়েস্টেজ পরিমাণ দিন।
-3. ✅ See wastage percentage. / ওয়েস্টেজ পার্সেন্টেজ দেখুন।
+1. নাম লিখে মাসিক বা বার্ষিক হিসাব বেছে নিন।
+2. পাঁচ খাতে আপনার খরচের অঙ্ক বসান।
+3. **আমার লস হিসাব করুন** চেপে রিপোর্ট কার্ড দেখুন।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+এটি মজার ছলে বানানো টুল; ফলাফল আনুমানিক, আর্থিক পরামর্শ নয়।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`wastage calculator` · `wastage percentage bangladesh` · `ওয়েস্টেজ ক্যালকুলেটর` · `ওয়েস্টেজ পার্সেন্টেজ` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Garments use? | গার্মেন্টসে চলবে কি? | ✅ Yes, production wastage. / হ্যাঁ, প্রোডাকশন ওয়েস্টেজ। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — wastage calculator, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
